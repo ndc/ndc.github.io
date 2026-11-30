@@ -19,6 +19,7 @@ layout: null
 <url><loc>{{site.url}}/apps/imagemap/</loc></url>
 <url><loc>{{site.url}}/apps/multiplication/</loc></url>
 <url><loc>{{site.url}}/apps/reorderplaylist/</loc></url>
+<url><loc>{{site.url}}/apps/rxpop/</loc></url>
 <url><loc>{{site.url}}/apps/ticketbooking/</loc></url>
 <url><loc>{{site.url}}/apps/selectshowvuempa/</loc></url>
 <url><loc>{{site.url}}/apps/watersort/</loc></url>
